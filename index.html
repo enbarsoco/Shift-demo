@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>לוח משמרות 23.12–30.12</title>
+<meta name="description" content="לוח משמרות שבועי בעברית, 23 עד 30 בדצמבר, ארבע משמרות של שש שעות ביום ושלושה אנשים בכל משמרת. מי במשמרת עכשיו, כרמל א, המשמרות שלי וכמה לכל אחד.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script>document.documentElement.className="js";try{var t=localStorage.getItem("shifts-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--bg:#eef1f5;--card:#fff;--ink:#141c26;--mute:#5d6b7a;--line:#dbe1e8;--acc:#e8502a;--acc-ink:#fff;--acc-soft:#fde9e2;--hero:#141c26;--hero-ink:#eef1f5;--carmel:#6d4bd8;--carmel-soft:#ece7fb;--n:#3b3f8f;--m:#c47b00;--a:#0b8f8a;--e:#a8437f;--disp:"Barlow Condensed","Assistant",sans-serif;--body:"Assistant","Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e141b;--card:#18212c;--ink:#eef2f6;--mute:#96a4b3;--line:#2a3644;--acc:#ff7a52;--acc-ink:#1a0d07;--acc-soft:#3a2018;--hero:#1d2937;--hero-ink:#eef2f6;--carmel:#b7a3ff;--carmel-soft:#2a2145;--n:#8e93ff;--m:#f2b340;--a:#3fd0c8;--e:#e98ac0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e141b;--card:#18212c;--ink:#eef2f6;--mute:#96a4b3;--line:#2a3644;--acc:#ff7a52;--acc-ink:#1a0d07;--acc-soft:#3a2018;--hero:#1d2937;--hero-ink:#eef2f6;--carmel:#b7a3ff;--carmel-soft:#2a2145;--n:#8e93ff;--m:#f2b340;--a:#3fd0c8;--e:#e98ac0}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.45 var(--body);-webkit-text-size-adjust:100%;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+main{max-width:560px;margin:0 auto;padding:14px 14px 28px;display:flex;flex-direction:column;gap:14px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.num{font-family:var(--disp);font-variant-numeric:tabular-nums;line-height:.95}
+.nojs nav,.nojs .js-only{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.top h1{font-size:30px;font-weight:800;line-height:1.05}
+.top p{color:var(--mute);font-size:13.5px;margin-top:2px}
+.theme{flex:none;min-height:44px;min-width:44px;padding:0 14px;border:1.5px solid var(--line);background:var(--card);border-radius:999px;font-weight:700;font-size:14px}
+.screen{display:none;flex-direction:column;gap:14px}
+.screen.on{display:flex}
+.nojs .screen{display:flex}
+h2.scr{font-size:24px;font-weight:800}
+.sub{color:var(--mute);font-size:14px;margin-top:-8px}
+/* now */
+.hero{background:var(--hero);color:var(--hero-ink);border-radius:22px;padding:18px 16px 16px;display:flex;flex-direction:column;gap:12px}
+.hero .lbl{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;opacity:.85}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff8a65;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero .time{font-size:64px;font-weight:700;line-height:.9}
+.crew{display:flex;flex-wrap:wrap;gap:7px}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;background:rgba(127,127,127,.22);font-weight:700;font-size:16.5px;color:inherit}
+.cmd{font-size:11px;font-weight:800;background:var(--acc);color:var(--acc-ink);border-radius:999px;padding:1px 8px}
+.bar{height:6px;border-radius:3px;background:rgba(127,127,127,.35);overflow:hidden}
+.bar i{display:block;height:100%;background:#ff8a65;border-radius:3px;transition:width .6s}
+.hero .ends{font-size:14.5px;opacity:.9}
+.carmel{background:var(--carmel-soft);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.carmel .hd{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.carmel .ttl{font-size:24px;font-weight:800;color:var(--carmel)}
+.carmel .when{font-size:13.5px;font-weight:700;color:var(--mute)}
+.carmel .pill{background:var(--card);color:var(--ink)}
+.pill.extra{outline:2px dashed var(--carmel);outline-offset:-2px}
+.pill .plus{color:var(--carmel);font-weight:800;font-size:14px}
+.pill.me,.nm.me{background:var(--acc);color:var(--acc-ink)}
+.pill.me .cmd,.nm.me .cmd{background:var(--acc-ink);color:var(--acc)}
+.pill.sel,.nm.sel{outline:2.5px solid var(--ink);outline-offset:-2.5px;font-weight:800}
+.nextcards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:5px}
+.mini .hd{font-size:13px;font-weight:800;color:var(--mute)}
+.mini .names{font-weight:700;font-size:15.5px;line-height:1.35}
+.mini .tbd{color:var(--mute);font-weight:600}
+.minenext{background:var(--acc-soft);border-radius:16px;padding:13px 15px;font-size:15.5px}
+.minenext b{font-weight:800}
+/* board */
+.days{display:flex;gap:7px;overflow-x:auto;margin:0 -14px;padding:2px 14px;scrollbar-width:none}
+.days::-webkit-scrollbar{display:none}
+.dchip{flex:none;min-width:56px;min-height:56px;padding:7px 0 8px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);text-align:center;font-size:12.5px;font-weight:700;color:var(--mute)}
+.dchip .num{display:block;font-size:26px;font-weight:700;color:var(--ink);margin-top:2px}
+.dchip.today{border-color:var(--acc)}
+.dchip.today .num{color:var(--acc)}
+#list,.histwrap{display:flex;flex-direction:column;gap:14px}
+.histbtn{align-self:flex-start;min-height:44px;padding:0 4px;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--mute)}
+.histbtn .chev{display:inline-block;transition:transform .25s}
+.histbtn[aria-expanded="true"] .chev{transform:rotate(-90deg)}
+.hist .dayhd .d{font-size:24px;color:var(--mute)}
+.hist .dayhd h3{font-size:15px;color:var(--mute)}
+.day{scroll-margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.dayhd{display:flex;align-items:baseline;gap:9px;padding:0 2px}
+.dayhd .d{font-size:32px;font-weight:700}
+.dayhd h3{font-size:17px;font-weight:800}
+.tag{font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--acc);color:var(--acc-ink)}
+.tag.soft{background:var(--line);color:var(--ink)}
+.rows{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.sh{display:flex;gap:12px;align-items:center;padding:12px 14px;border-inline-start:5px solid var(--tone)}
+.sh+.sh{border-top:1px solid var(--line)}
+.sh.n{--tone:var(--n)}.sh.m{--tone:var(--m)}.sh.a{--tone:var(--a)}.sh.e{--tone:var(--e)}
+.sh .t{flex:none;width:84px}
+.sh .t .num{font-size:28px;font-weight:700}
+.sh .t small{display:block;font-size:12.5px;font-weight:800;color:var(--tone);margin-top:3px}
+.sh .p{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:6px}
+.nm{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 13px;border-radius:12px;background:var(--bg);font-weight:700;font-size:16px;white-space:nowrap}
+.sh.live{box-shadow:inset 0 0 0 2px var(--acc)}
+.sh.past{opacity:.42}
+.nowtag{flex:none;font-size:12.5px;font-weight:800;color:var(--acc)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:26px 18px;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+/* mine + team */
+.pickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pickgrid button{min-height:52px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);font-weight:700;font-size:16px;padding:0 6px}
+.pickgrid button.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.sumcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.sumcard strong{font-size:18px;display:block}
+.sumcard span{color:var(--mute);font-size:14px}
+.copy{min-height:48px;padding:0 18px;border-radius:13px;background:var(--ink);color:var(--bg);font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tagbtn{min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:16px}
+.tagbtn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tagbtn.me{border-color:var(--acc);color:var(--acc)}
+.tagbtn.me.on{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.clearbar{display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1.5px solid var(--ink);border-radius:14px;padding:8px 8px 8px 15px;font-weight:700}
+.clearbar.show{display:flex}
+.clearbar button{min-height:44px;padding:0 15px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:800}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.st{display:flex;align-items:center;gap:12px;width:100%;padding:10px 14px;min-height:56px;text-align:start}
+.st+.st{border-top:1px solid var(--line)}
+.st b{width:66px;flex:none;font-size:16.5px}
+.st .trk{flex:1;height:9px;border-radius:5px;background:var(--bg);overflow:hidden}
+.st .trk i{display:block;height:100%;background:var(--ink);border-radius:5px}
+.st.me b{color:var(--acc)}.st.me .trk i{background:var(--acc)}
+.st.sel{box-shadow:inset 0 0 0 2.5px var(--ink)}
+.st.sel b{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.st span{font-size:13.5px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+/* bottom nav */
+nav{position:fixed;bottom:0;inset-inline:0;z-index:10;background:var(--card);border-top:1px solid var(--line);display:flex;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+nav button{flex:1;min-height:56px;border-radius:14px;color:var(--mute);font-weight:800;font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+nav button .ic{font-size:20px;line-height:1}
+nav button.on{color:var(--acc);background:var(--acc-soft)}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <div><h1>לוח משמרות</h1><p id="rangeLbl">23.12–30.12 · מפקד ושני חיילים בכל משמרת</p></div>
+  <button type="button" class="theme js-only" id="themeBtn" aria-label="החלפת בהיר וכהה">כהה</button>
+</header>
+
+<section class="screen on" id="scr-now" aria-label="עכשיו">
+  <div class="hero">
+    <div class="lbl"><span class="dot"></span><span id="nowLbl">עכשיו במשמרת</span></div>
+    <div class="time num" id="nowTime" dir="ltr"></div>
+    <div class="crew" id="nowCrew"></div>
+    <div class="bar"><i id="nowBar" style="width:0"></i></div>
+    <div class="ends" id="nowSub"></div>
+  </div>
+  <div id="carmelBox"></div>
+  <div class="nextcards" id="nextCards"></div>
+  <div class="minenext" id="mineNext"></div>
+</section>
+
+<section class="screen" id="scr-board" aria-label="לוח">
+  <nav class="days" id="dayNav" aria-label="קפיצה ליום" style="position:static;border:0;background:none;padding:2px 14px"></nav>
+  <div id="list"></div>
+</section>
+
+<section class="screen" id="scr-mine" aria-label="שלי">
+  <h2 class="scr">המשמרות שלי</h2>
+  <p class="sub">בוחרים שם פעם אחת — הבחירה נשמרת במכשיר הזה, והשם יסומן בכל הלוח.</p>
+  <div class="pickgrid" id="pickGrid"></div>
+  <div id="mineBox"></div>
+</section>
+
+<section class="screen" id="scr-team" aria-label="צוות">
+  <h2 class="scr">צוות</h2>
+  <p class="sub">לחיצה על שם מציגה את המשמרות שלו. לחיצה חוזרת מבטלת.</p>
+  <div class="tags" id="tags"></div>
+  <div class="clearbar" id="clearBar"><span id="clearLbl"></span><button type="button" id="clearBtn">ניקוי בחירה ✕</button></div>
+  <div id="selBox"></div>
+  <h2 class="scr">כמה לכל אחד</h2>
+  <p class="sub">מספר משמרות בלוח הזה. הרביעי הנוסף של כרמל א לא נספר.</p>
+  <div class="tbl" id="stats"></div>
+</section>
+<noscript><section aria-label="לוח משמרות">
+<div class="day"><div class="dayhd"><span class="d num">23.12</span><h3>יום רביעי</h3></div><div class="rows">
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">אבי<span class=cmd>מפקד</span></span><span class="nm">יקי</span><span class="nm">איתמר</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">סלסטה</span><span class="nm">קלינה</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">24.12</span><h3>יום חמישי</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">יוני</span><span class="nm">שוהם</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">אבי<span class=cmd>מפקד</span></span><span class="nm">זק</span><span class="nm">עומר</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">ענבר</span><span class="nm">איתמר</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">לוסטיג<span class=cmd>מפקד</span></span><span class="nm">יוני</span><span class="nm">שוהם</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">25.12</span><h3>יום שישי</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">סלסטה</span><span class="nm">קלינה</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">זק</span><span class="nm">עומר</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">ענבר</span><span class="nm">יוני</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">שוהם</span><span class="nm">קלינה</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">26.12</span><h3>יום שבת</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">לוסטיג<span class=cmd>מפקד</span></span><span class="nm">סלסטה</span><span class="nm">עומר</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">זק</span><span class="nm">ענבר</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">יוני</span><span class="nm">שוהם</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">לוסטיג<span class=cmd>מפקד</span></span><span class="nm">קלינה</span><span class="nm">סלסטה</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">27.12</span><h3>יום ראשון</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">נדב<span class=cmd>מפקד</span></span><span class="nm">איתמר</span><span class="nm">ענבר</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">זק</span><span class="nm">עומר</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">אבי<span class=cmd>מפקד</span></span><span class="nm">חיים</span><span class="nm">יוני</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">נדב<span class=cmd>מפקד</span></span><span class="nm">יקי</span><span class="nm">קלינה</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">28.12</span><h3>יום שני</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">זק</span><span class="nm">שוהם</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">אבי<span class=cmd>מפקד</span></span><span class="nm">איתמר</span><span class="nm">סלסטה</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">ענבר</span><span class="nm">עומר</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">חיים</span><span class="nm">יוני</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">29.12</span><h3>יום שלישי</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">אבי<span class=cmd>מפקד</span></span><span class="nm">יקי</span><span class="nm">איתמר</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">קלינה</span><span class="nm">סלסטה</span></div></div>
+<div class="sh a"><div class="t"><span class="num" dir="ltr">12–18</span><small>צהריים</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">שוהם</span><span class="nm">זק</span></div></div>
+<div class="sh e"><div class="t"><span class="num" dir="ltr">18–00</span><small>ערב</small></div><div class="p"><span class="nm">אבינועם<span class=cmd>מפקד</span></span><span class="nm">עומר</span><span class="nm">יוני</span></div></div>
+</div></div>
+<div class="day"><div class="dayhd"><span class="d num">30.12</span><h3>יום רביעי</h3></div><div class="rows">
+<div class="sh n"><div class="t"><span class="num" dir="ltr">00–06</span><small>לילה</small></div><div class="p"><span class="nm">מתוקי<span class=cmd>מפקד</span></span><span class="nm">חיים</span><span class="nm">יקי</span></div></div>
+<div class="sh m"><div class="t"><span class="num" dir="ltr">06–12</span><small>בוקר</small></div><div class="p"><span class="nm">כפיר<span class=cmd>מפקד</span></span><span class="nm">קלינה</span><span class="nm">איתמר</span></div></div>
+</div></div>
+</section></noscript>
+</main>
+
+<nav aria-label="ניווט ראשי">
+  <button type="button" data-tab="now" class="on"><span class="ic">●</span>עכשיו</button>
+  <button type="button" data-tab="board"><span class="ic">▦</span>לוח</button>
+  <button type="button" data-tab="mine"><span class="ic">★</span>שלי</button>
+  <button type="button" data-tab="team"><span class="ic">☰</span>צוות</button>
+</nav>
+
+<script>
+const RAW=[
+["23.12", [[12, "אבי, יקי, איתמר"], [18, "אבינועם, סלסטה, קלינה"]]],
+["24.12", [[0, "כפיר, יוני, שוהם"], [6, "אבי, זק, עומר"], [12, "מתוקי, ענבר, איתמר"], [18, "לוסטיג, יוני, שוהם"]]],
+["25.12", [[0, "אבינועם, סלסטה, קלינה"], [6, "כפיר, זק, עומר"], [12, "מתוקי, ענבר, יוני"], [18, "אבינועם, שוהם, קלינה"]]],
+["26.12", [[0, "לוסטיג, סלסטה, עומר"], [6, "כפיר, זק, ענבר"], [12, "מתוקי, יוני, שוהם"], [18, "לוסטיג, קלינה, סלסטה"]]],
+["27.12", [[0, "נדב, איתמר, ענבר"], [6, "אבינועם, זק, עומר"], [12, "אבי, חיים, יוני"], [18, "נדב, יקי, קלינה"]]],
+["28.12", [[0, "מתוקי, זק, שוהם"], [6, "אבי, איתמר, סלסטה"], [12, "כפיר, ענבר, עומר"], [18, "אבינועם, חיים, יוני"]]],
+["29.12", [[0, "אבי, יקי, איתמר"], [6, "מתוקי, קלינה, סלסטה"], [12, "כפיר, שוהם, זק"], [18, "אבינועם, עומר, יוני"]]],
+["30.12", [[0, "מתוקי, חיים, יקי"], [6, "כפיר, קלינה, איתמר"]]]
+];
+function nowIL(){
+  try{
+    const o={};new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Jerusalem",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric",hourCycle:"h23"}).formatToParts(new Date()).forEach(p=>o[p.type]=+p.value);
+    return new Date(o.year,o.month-1,o.day,o.hour%24,o.minute,o.second);
+  }catch(e){return new Date();}
+}
+const DAYS=["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+const SHORT=["א׳","ב׳","ג׳","ד׳","ה׳","ו׳","ש׳"];
+const KIND={0:["לילה","n"],6:["בוקר","m"],12:["צהריים","a"],18:["ערב","e"]};
+const pad=n=>String(n).padStart(2,"0");
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const YEAR=2026,M0=+RAW[0][0].split(".")[1];
+const days=RAW.map(([label,ss])=>{
+  const dn=+label.split(".")[0],mo=+label.split(".")[1],yr=mo<M0?YEAR+1:YEAR,date=new Date(yr,mo-1,dn);
+  const d={id:"day-"+dn+"-"+mo,dn,label,date,name:DAYS[date.getDay()],short:SHORT[date.getDay()]};
+  d.shifts=ss.map(([h,p])=>({d,h,p:p.split(", "),start:new Date(yr,mo-1,dn,h),end:new Date(yr,mo-1,dn,h+6),t:pad(h)+"–"+pad((h+6)%24),kind:KIND[h]}));
+  return d;
+});
+const all=days.reduce((a,d)=>a.concat(d.shifts),[]);
+const count={};
+all.forEach(s=>s.p.forEach(n=>{(count[n]=count[n]||{c:0,night:0}).c++;if(s.h===0)count[n].night++;}));
+const NAMES=Object.keys(count).sort((a,b)=>a.localeCompare(b,"he"));
+
+const state={me:null,sel:null,tab:"now",hist:false};
+try{const m=localStorage.getItem("shifts-me");if(m&&count[m])state.me=m;}catch(e){}
+function saveMe(){try{state.me?localStorage.setItem("shifts-me",state.me):localStorage.removeItem("shifts-me");}catch(e){}}
+
+// Fair pick of the 4th כרמל א: from the crew two shifts ahead, the one picked least so far (then longest ago), never someone on shift at that time.
+// לוסטיג is the manager: he is never the extra 4th, only in כרמל א when he is really one of the next shift's three.
+const EXTRA=(function(){
+  const cnt={},last={},out=[];
+  for(let i=0;i<all.length;i++){
+    const a=all[i+1],b=all[i+2];
+    if(!a||!b){out.push(null);continue;}
+    const cand=b.p.filter(n=>n!=="לוסטיג"&&all[i].p.indexOf(n)<0&&a.p.indexOf(n)<0);
+    if(!cand.length){out.push(null);continue;}
+    cand.sort((x,y)=>((cnt[x]||0)-(cnt[y]||0))||((x in last?last[x]:-1)-(y in last?last[y]:-1))||x.localeCompare(y,"he"));
+    const pk=cand[0];cnt[pk]=(cnt[pk]||0)+1;last[pk]=i;out.push(pk);
+  }
+  return out;
+})();
+
+function rel(ms){
+  const min=Math.max(0,Math.round(ms/60000));
+  if(min<1)return "ממש עכשיו";
+  if(min<60)return "בעוד "+min+" דק׳";
+  const h=Math.floor(min/60),m=min%60;
+  if(h<24)return "בעוד "+(h===1?"שעה":h+" שע׳")+(m?" ו־"+m+" דק׳":"");
+  const d=Math.floor(h/24),rh=h%24;
+  return "בעוד "+(d===1?"יום":d===2?"יומיים":d+" ימים")+(rh?" ו־"+rh+" שע׳":"");
+}
+const sameDay=(a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();
+function dayTag(date){
+  const now=nowIL(),tm=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+  return sameDay(date,now)?"היום":sameDay(date,tm)?"מחר":"";
+}
+const hh=d=>'<span dir="ltr">'+pad(d.getHours())+':00</span>';
+
+// One name button, used everywhere: commander (first in crew) gets a tag,
+// my name is accent-filled, the selected person gets a minimalist ink outline.
+function nameBtn(n,isCmd,cls,extra){
+  const c=[cls||"nm",n===state.me?"me":"",n===state.sel&&n!==state.me?"sel":"",extra?"extra":""].join(" ").trim();
+  return '<button type="button" class="'+c+'" data-n="'+esc(n)+'" aria-pressed="'+(n===state.sel)+'">'
+    +(extra?'<span class="plus">+ רביעי</span>':"")+esc(n)
+    +(isCmd?'<span class="cmd">מפקד</span>':"")+"</button>";
+}
+const crewBtns=(p,cls)=>p.map((n,i)=>nameBtn(n,i===0,cls)).join("");
+
+function shiftRow(s,now){
+  const cls=["sh",s.kind[1],s.end<=now?"past":"",s.start<=now&&now<s.end?"live":""].join(" ");
+  return '<div class="'+cls+'"><div class="t"><span class="num" dir="ltr">'+s.t+'</span><small>'+s.kind[0]+'</small></div>'
+    +'<div class="p">'+crewBtns(s.p)+"</div>"
+    +(s.start<=now&&now<s.end?'<span class="nowtag">עכשיו</span>':"")+"</div>";
+}
+function daySection(d,shifts,now){
+  const tag=dayTag(d.date);
+  return '<section class="day" id="'+d.id+'"><div class="dayhd"><span class="d num">'+d.label+'</span><h3>יום '+d.name+"</h3>"
+    +(tag?'<span class="tag'+(tag==="מחר"?" soft":"")+'">'+tag+"</span>":"")+'</div><div class="rows">'
+    +shifts.map(s=>shiftRow(s,now)).join("")+"</div></section>";
+}
+function personShifts(name){
+  const now=nowIL();
+  const mine=all.filter(s=>s.p.includes(name));
+  const byDay=days.map(d=>({d,ss:d.shifts.filter(s=>s.p.includes(name))})).filter(x=>x.ss.length);
+  return {mine,html:byDay.map(x=>daySection(x.d,x.ss,now)).join("")};
+}
+function summaryCard(title,shifts){
+  const nights=shifts.filter(s=>s.h===0).length;
+  return '<div class="sumcard"><div><strong>'+esc(title)+"</strong><span>"
+    +(shifts.length===1?"משמרת אחת":shifts.length+" משמרות")+" · "+shifts.length*6+" שעות"
+    +(nights?" · "+(nights===1?"לילה אחד":nights+" לילות"):"")+'</span></div>'
+    +'<button type="button" class="copy" data-copy="'+esc(title)+'">העתקה</button></div>';
+}
+
+function renderNow(){
+  const now=nowIL(),cur=all.find(s=>s.start<=now&&now<s.end),first=all[0],last=all[all.length-1];
+  const bar=$("nowBar");
+  if(cur){
+    $("nowLbl").textContent="עכשיו במשמרת · "+cur.kind[0];
+    $("nowTime").textContent=cur.t;
+    $("nowCrew").innerHTML=crewBtns(cur.p,"pill");
+    bar.style.width=Math.round((now-cur.start)/(cur.end-cur.start)*100)+"%";
+    $("nowSub").textContent="מתחלפים "+rel(cur.end-now);
+    const i=all.indexOf(cur),a=all[i+1],b=all[i+2],x=EXTRA[i];
+    $("carmelBox").innerHTML=a
+      ?'<div class="carmel"><div class="hd"><span class="ttl">כרמל א</span><span class="when">עולים ב־'+hh(a.start)+'</span></div><div class="crew">'
+        +crewBtns(a.p,"pill")+(x?nameBtn(x,false,"pill",true):'<span class="pill"><span class="plus">+ רביעי</span> טרם נקבע</span>')+"</div></div>"
+      :"";
+    $("nextCards").innerHTML=
+      '<div class="mini"><span class="hd">עולים הבאים · '+(a?hh(a.start):"")+'</span><span class="names">'+(a?esc(a.p.join(" · ")):'<span class="tbd">טרם נקבע</span>')+"</span></div>"
+      +'<div class="mini"><span class="hd">עולים אחריהם · '+(b?hh(b.start):"")+'</span><span class="names">'+(b?esc(b.p.join(" · ")):'<span class="tbd">טרם נקבע</span>')+"</span></div>";
+  }else{
+    const s=now<first.start?first:last;
+    $("nowLbl").textContent=now<first.start?"הלוח עוד לא התחיל":"הלוח הסתיים";
+    $("nowTime").textContent=s.t;
+    $("nowCrew").innerHTML=crewBtns(s.p,"pill");
+    bar.style.width=now<first.start?"0":"100%";
+    $("nowSub").textContent=now<first.start
+      ?"המשמרת הראשונה: "+first.d.name+" "+first.d.label+", "+rel(first.start-now)
+      :"המשמרת האחרונה הייתה ב"+last.d.name+" "+last.d.label;
+    $("carmelBox").innerHTML="";$("nextCards").innerHTML="";
+  }
+  const mn=$("mineNext");
+  if(!state.me){mn.innerHTML='רוצה לראות מתי המשמרת הבאה שלך? <b>בוחרים שם במסך ״שלי״.</b>';return;}
+  const next=all.find(s=>s.start>now&&s.p.includes(state.me));
+  mn.innerHTML=next
+    ?"המשמרת הבאה שלך: <b>"+next.d.name+" "+next.d.label+', <span dir="ltr">'+next.t+"</span></b> · "+rel(next.start-now)+" · עם "+esc(next.p.filter(n=>n!==state.me).join(" ו"))
+    :"<b>"+esc(state.me)+", אין לך עוד משמרות בלוח הזה.</b>";
+}
+
+function renderBoard(){
+  const now=nowIL();
+  const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  let show=days.filter(d=>d.date>=today);
+  const past=show.length?days.filter(d=>d.date<today):[];
+  if(!show.length)show=days;
+  // Past days live in a small collapsed history row above today; today's
+  // already-ended shifts stay dimmed in place in today's list.
+  const hist=past.length
+    ?'<button type="button" class="histbtn" data-hist aria-expanded="'+state.hist+'">משמרות שעברו השבוע <span class="chev">▸</span></button>'
+      +(state.hist?'<div class="histwrap hist">'+past.map(d=>daySection(d,d.shifts,now)).join("")+"</div>":"")
+    :"";
+  $("list").innerHTML=hist+show.map(d=>daySection(d,d.shifts,now)).join("");
+  $("dayNav").innerHTML=show.map(d=>'<button type="button" class="dchip'+(dayTag(d.date)==="היום"?" today":"")+'" data-d="'+d.id+'">'+d.short+'<span class="num">'+d.dn+"</span></button>").join("");
+}
+
+function renderMine(){
+  $("pickGrid").innerHTML=NAMES.map(n=>'<button type="button" class="'+(n===state.me?"on":"")+'" data-pick="'+esc(n)+'" aria-pressed="'+(n===state.me)+'">'+esc(n)+"</button>").join("");
+  if(!state.me){$("mineBox").innerHTML='<div class="empty"><b>עוד לא בחרת שם</b>לחיצה על שם למעלה, וכל המשמרות שלך יופיעו כאן.</div>';return;}
+  const {mine,html}=personShifts(state.me);
+  $("mineBox").innerHTML=summaryCard("המשמרות של "+state.me,mine)+(html||'<div class="empty"><b>אין לך משמרות בלוח הזה</b></div>');
+}
+
+function renderTeam(){
+  $("tags").innerHTML=NAMES.map(n=>'<button type="button" class="tagbtn'+(n===state.sel?" on":"")+(n===state.me?" me":"")+'" data-n="'+esc(n)+'" aria-pressed="'+(n===state.sel)+'">'+esc(n)+"</button>").join("");
+  $("clearBar").classList.toggle("show",!!state.sel);
+  if(state.sel)$("clearLbl").textContent="מציג את "+state.sel;
+  if(state.sel){
+    const {mine,html}=personShifts(state.sel);
+    $("selBox").innerHTML=summaryCard("המשמרות של "+state.sel,mine)+html;
+  }else $("selBox").innerHTML="";
+  const max=Math.max(...NAMES.map(n=>count[n].c));
+  $("stats").innerHTML=NAMES.slice().sort((a,b)=>count[b].c-count[a].c||a.localeCompare(b,"he")).map(n=>{
+    const c=count[n];
+    return '<button type="button" class="st'+(n===state.me?" me":"")+(n===state.sel?" sel":"")+'" data-n="'+esc(n)+'" aria-pressed="'+(n===state.sel)+'"><b>'+esc(n)+'</b><div class="trk"><i style="width:'+(c.c/max*100)+'%"></i></div><span>'+c.c+" · "+c.c*6+" שע׳ · "+c.night+" לילה</span></button>";
+  }).join("");
+}
+
+function render(){
+  document.querySelectorAll("nav [data-tab]").forEach(b=>b.classList.toggle("on",b.dataset.tab===state.tab));
+  ["now","board","mine","team"].forEach(t=>$("scr-"+t).classList.toggle("on",t===state.tab));
+  renderNow();renderBoard();renderMine();renderTeam();
+}
+function setTab(t){state.tab=t;render();window.scrollTo({top:0});}
+
+document.addEventListener("click",e=>{
+  const tab=e.target.closest("[data-tab]");
+  if(tab){setTab(tab.dataset.tab);return;}
+  if(e.target.closest("[data-hist]")){state.hist=!state.hist;renderBoard();return;}
+  const pick=e.target.closest("[data-pick]");
+  if(pick){
+    state.me=state.me===pick.dataset.pick?null:pick.dataset.pick;
+    saveMe();render();return;
+  }
+  if(e.target.closest("#clearBtn")){state.sel=null;render();return;}
+  const copy=e.target.closest("[data-copy]");
+  if(copy){
+    const name=copy.dataset.copy.replace("המשמרות של ","");
+    const lines=all.filter(s=>s.p.includes(name)).map(s=>s.d.name+" "+s.d.label+" · "+s.t+" · "+s.p.join(", "));
+    const done=ok=>{copy.textContent=ok?"הועתק ✓":"ההעתקה נחסמה";setTimeout(()=>copy.textContent="העתקה",1800);};
+    try{navigator.clipboard.writeText(copy.dataset.copy+"\n"+lines.join("\n")).then(()=>done(true),()=>done(false));}catch(err){done(false);}
+    return;
+  }
+  const nb=e.target.closest("[data-n]");
+  if(nb){
+    const n=nb.dataset.n;
+    state.sel=state.sel===n?null:n;
+    if(state.sel&&state.tab!=="team")state.tab="team";
+    render();return;
+  }
+  const db=e.target.closest("[data-d]");
+  if(db){const el=$(db.dataset.d);if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+});
+
+// Theme: follows the phone by default; the button overrides and remembers.
+function themeLabel(){
+  const t=document.documentElement.dataset.theme;
+  const dark=t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+  $("themeBtn").textContent=dark?"בהיר":"כהה";
+}
+$("themeBtn").addEventListener("click",()=>{
+  const t=document.documentElement.dataset.theme;
+  const dark=t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme=dark?"light":"dark";
+  try{localStorage.setItem("shifts-theme",document.documentElement.dataset.theme);}catch(e){}
+  themeLabel();
+});
+try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",themeLabel);}catch(e){}
+
+themeLabel();
+render();
+setInterval(()=>{if(state.tab==="now")renderNow();else if(state.tab==="board")renderBoard();},30000);
+</script>
+</body>
+</html>
